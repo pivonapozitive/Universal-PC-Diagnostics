@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+artifacts/
+dist/
+TestResults/
+*.user
+*.suo
+.vs/
+.idea/
+*.log
+*.nupkg
+
+# Local reference-only tools. These are not part of the application or its release artifacts.
+/cpuz.exe
+/DiskInfo64A.exe
+/GPU-Z.exe
+/msinfo32.exe
+
+# Local evidence captured while testing on a developer machine.
+/assets/screens/
